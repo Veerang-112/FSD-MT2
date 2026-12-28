@@ -9,7 +9,7 @@ app.get('/', (req, res) => {
         if (err) {
             return res.status(500).send('Error loading Home Page');
         }
-        res.send(data);
+        res.type('html').send(data);
     });
 });
 
@@ -19,7 +19,7 @@ app.get('/about', (req, res) => {
         if (err) {
             return res.status(500).send('Error loading About Page');
         }
-        res.send(data);
+        res.type('html').send(data);
     });
 });
 
@@ -28,7 +28,7 @@ app.get('/contact', (req, res) => {
         if (err) {
             return res.status(500).send('Error loading Contact Page');
         }
-        res.send(data);
+        res.type('html').send(data);
     });
 });
 
