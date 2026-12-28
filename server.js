@@ -13,7 +13,6 @@ app.get('/', (req, res) => {
     });
 });
 
-
 app.get('/about', (req, res) => {
     fs.readFile(path.join(__dirname, 'pages', 'about.html'), (err, data) => {
         if (err) {
@@ -31,7 +30,6 @@ app.get('/contact', (req, res) => {
         res.type('html').send(data);
     });
 });
-
 
 app.listen(3000, () => {
     console.log('Express server running on port 3000');
